@@ -18,7 +18,7 @@ It started as a learning project in molecular biology and bioinformatics, so the
 ## Install
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/crisprkit.git
+git clone https://github.com/orkunn1/crisprkit.git
 cd crisprkit
 pip install -e .            # add ".[dev]" to get pytest
 ```
